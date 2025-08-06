@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character Counter</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .input-text {
+        resize: none;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="Container w-screen h-screen px-2 py-2 bg-[#FA8072] flex justify-center items-center"
+    >
+      <div class="character-counter w-[450px] rounded-lg bg-pink-300 px-4 py-8">
+        <div
+          class="text-[25px] font-semibold flex items-center justify-between px-2"
+        >
+          <h1>Real-time Charater Counter</h1>
+          <i
+            class="clear-icon ri-refresh-line text-red-500 active:text-red-700 active:scale-95 hover:text-red-400"
+          ></i>
+        </div>
+        <div class="input-box w-full h-full mt-5">
+          <textarea
+            maxlength="150"
+            class="w-[100%] input-text border-1 px-2 py-1 h-[105px] outline-none border-1 border-blue-500 bg-white resize-none"
+          ></textarea>
+        </div>
+
+        <div class="count mt-2 flex justify-between items-center w-full px-4">
+          <div class="total-characters">
+            <h2
+              class="flex text-gray-500 text-xl font-semibold items-center gap-2"
+            >
+              Total Characters:
+              <span class="char-value font-semibold text-[25px] text-purple-500"
+                >0</span
+              >
+            </h2>
+          </div>
+          <div class="remaining-characters">
+            <h2
+              class="flex text-gray-500 text-xl font-semibold items-center gap-2"
+            >
+              Remaining:
+              <span
+                class="remaining-value font-semibold text-xl text-red-500 text-[25px]"
+                >0</span
+              >
+            </h2>
+          </div>
+        </div>
+
+        <div class="words mt-2 flex justify-between items-center w-full px-4">
+          <div class="total-characters">
+            <h2
+              class="flex text-gray-500 text-xl font-semibold items-center gap-2"
+            >
+              Total Words:
+              <span
+                class="totalWords-value font-semibold text-[25px] text-purple-500"
+                >0</span
+              >
+            </h2>
+          </div>
+          <div class="">
+            <h2
+              class="flex text-gray-500 text-xl font-semibold items-center gap-2"
+            >
+              Remaining:
+              <span
+                class="remaining-words font-semibold text-xl text-red-500 text-[25px]"
+                >30</span
+              >
+            </h2>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </body>
+</html>
